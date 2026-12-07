@@ -64,7 +64,7 @@ If the components do not fit properly into the slots, it can be moved into the s
 
 ## OUTPUT:
 
-![Uploading Technical Drawing Title Block Update.png…]()
+<img width="1483" height="1061" alt="Technical Drawing Title Block Update" src="https://github.com/user-attachments/assets/8f183b62-62a9-4fb1-8049-ee173dc63843" />
 
 
 ## RESULT:
